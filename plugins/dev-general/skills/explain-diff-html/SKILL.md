@@ -16,8 +16,8 @@ Copy `${CLAUDE_SKILL_DIR}/assets/template.html` to your output path and fill in 
 ## Output format
 
 - **One self-contained `.html` file** — inline CSS and JavaScript, no external assets or CDNs. It must open correctly from `file://`.
-- **Filename starts with today's date**, `YYYY-MM-DD-explanation-<slug>.html`, so files stay time-sorted. Get the date from the environment (it's in your context), don't guess.
-- **Save it outside the code repo** (e.g. `/tmp/`), so it never lands in version control.
+- **Save it to `~/dev-journal/learning/private/`**, which sits outside every code repo so it never lands in version control, and survives a reboot (unlike `/tmp`). Create the folder if needed.
+- **Name it `<slug>.html`** with no date prefix. If the explainer accompanies a study guide there, use the guide's base name (`<author>-<topic>.html` beside `<author>-<topic>.md`). Ask before overwriting an existing file.
 - **One long page** with a header, a table of contents, and section headers you can link to. Do **not** use tabs for the top-level structure — it's a document you scroll, not an app.
 - Responsive enough to read on a phone (a single media query is usually plenty).
 
@@ -59,7 +59,7 @@ Use callouts (the template has definition / key-insight / edge-case variants) fo
 
 ## Before saving — quick self-check
 
-- Single self-contained file; opens from `file://`; filename date-prefixed and outside the repo.
+- Single self-contained file; opens from `file://`; saved to `~/dev-journal/learning/private/` with no date prefix.
 - All four sections present, plus a TOC; no top-level tabs.
 - Every code block is `<pre>` or has `white-space: pre`/`pre-wrap`.
 - Diagrams are HTML (no ASCII); a small reused set, with example data.
