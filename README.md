@@ -1,7 +1,7 @@
 # claude-skills
 
 A small marketplace of [Claude Code](https://claude.com/claude-code) skills for
-Drupal development and general coding workflows. The skills are grouped into two
+Drupal development and general coding workflows. The skills are grouped into three
 independently-installable plugins so you only pull in what you want.
 
 ## Install
@@ -12,6 +12,7 @@ Add the marketplace, then install the plugin(s) you want:
 /plugin marketplace add foxtrotcharlie/claude-skills
 /plugin install drupal-dev@claude-skills
 /plugin install dev-general@claude-skills
+/plugin install code-quality@claude-skills
 ```
 
 ## Updating
@@ -103,6 +104,27 @@ Framework-agnostic workflow skills:
   into discrete steps and explains the non-obvious *why* after each one.
 - **skill-prospector** — mines recent Claude Code sessions for repetitive tasks
   that are good candidates to become reusable skills.
+
+### `code-quality`
+
+- **ub-mode** — two modes. Build mode works test-first on a change, then
+  measures the changed code. Review mode checks a pull request and reports
+  findings without editing anything. The measures are CRAP, mutation testing
+  and duplication, each run by a real tool rather than estimated.
+  `drupal.md` has the PHP and Drupal commands (PHPUnit Crap4J, Infection,
+  jscpd, all under DDEV), and `drupal-test-smells.md` lists test patterns the
+  tools don't catch.
+
+  Prerequisites: the skill runs the tools from `~/www/personal/tools/<tool>/`.
+  Clone [crapper](https://github.com/unclebob/crapper),
+  [mutator](https://github.com/unclebob/mutator) and
+  [dryer](https://github.com/unclebob/dryer) there (side by side, because
+  mutator reads crapper), and put the
+  [Infection](https://github.com/infection/infection) release PHAR at
+  `~/www/personal/tools/infection/infection.phar` for PHP. Swift projects also
+  use [swift-mutation-testing](https://github.com/ericodx/swift-mutation-testing).
+  If you keep the tools elsewhere, change the path in `SKILL.md` and
+  `drupal.md`.
 
 ## License
 

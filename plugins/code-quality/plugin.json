@@ -1,0 +1,6 @@
+{
+  "name": "code-quality",
+  "version": "1.0.0",
+  "description": "ub-mode: test-first changes and pull request checks measured with real tools for CRAP, mutation and duplication, with Drupal/PHP commands and a Drupal test-smells checklist.",
+  "author": { "name": "Charles Tanton" }
+}

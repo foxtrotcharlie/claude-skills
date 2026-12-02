@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "General-purpose Claude Code skills for Drupal development and everyday coding workflows.",
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "plugins": [
     {
@@ -24,6 +24,14 @@
       "author": { "name": "Charles Tanton" },
       "category": "productivity",
       "source": "./plugins/dev-general"
+    },
+    {
+      "name": "code-quality",
+      "description": "ub-mode: test-first changes and pull request checks measured with real tools for CRAP, mutation and duplication, with Drupal/PHP commands and a Drupal test-smells checklist.",
+      "version": "1.0.0",
+      "author": { "name": "Charles Tanton" },
+      "category": "development",
+      "source": "./plugins/code-quality"
     }
   ]
 }
